@@ -252,16 +252,61 @@ Note: iOS builds require macOS. For cross-platform dev teams, test Android on Wi
 
 ```
 ReactNativeApps/
-	sample-navigation/
-	sample-networking/
-	sample-performance/
-	sample-native-modules/
+	LoginScreenApp/          # ✅ Complete - Authentication & form handling
+	sample-navigation/       # Navigation patterns and best practices
+	sample-networking/       # API integration and data fetching
+	sample-performance/      # Performance optimization techniques
+	sample-native-modules/   # Native module integration
+	sample-state-management/ # Redux, Zustand, Context patterns
+	sample-animations/       # Animations and gestures
+	sample-offline/          # Offline support and data sync
 ```
+
+### Current Sample Apps
+
+#### 🔐 LoginScreenApp
+**Status: Complete** | **Focus: Authentication & Forms**
+
+A comprehensive login screen implementation demonstrating:
+- Modern, accessible UI design
+- Real-time form validation with TypeScript
+- Custom reusable components (Button, Input, LoadingSpinner)
+- Authentication flow with loading states and error handling
+- React Native best practices and testing patterns
+- Centralized theme system and responsive design
+
+**Key Technologies:** React Hooks, TypeScript, Custom Components, Jest Testing
+
+**Getting Started:**
+```bash
+cd LoginScreenApp
+npm install
+npm run ios  # or npm run android
+```
+
+**Demo Credentials:** `demo@example.com` / `password123`
+
+**Learn More:** See `LoginScreenApp/README.md` for detailed documentation
+
+---
+
+### Planned Sample Apps
+
+- **sample-navigation/**: React Navigation patterns, deep linking, tab and stack navigators
+- **sample-networking/**: API integration, data fetching, caching strategies, offline support
+- **sample-performance/**: FlatList optimization, image handling, memory management
+- **sample-native-modules/**: iOS/Android native module integration, bridging
+- **sample-state-management/**: Redux Toolkit, Zustand, Context API patterns
+- **sample-animations/**: Reanimated, gesture handling, micro-interactions
+- **sample-offline/**: Offline-first architecture, data synchronization
+
+---
 
 - Each sample should include its own README with:
 	- What it demonstrates
 	- Setup quirks (if any)
 	- How to run (iOS/Android)
+	- Key learning points and best practices
 
 ---
 
